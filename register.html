@@ -1,0 +1,82 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1"><title>Register | Fork &amp; Flame</title>
+<meta name="description" content="Fork & Flame — premium restaurant food ordering. Biryani, pizza, burgers and more, delivered hot.">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+<link href="css/style.css" rel="stylesheet"></head><body data-page="login"><div class="topbar"><div class="container d-flex justify-content-between flex-wrap gap-2">
+<span><i class="bi bi-bicycle"></i> Free delivery on orders over $35 &nbsp;·&nbsp; Use code <a href="menu.html">FLAME20</a> for 20% off</span>
+<span class="d-none d-md-inline"><i class="bi bi-telephone-fill"></i> +880 1700-000000 &nbsp;·&nbsp; <i class="bi bi-clock-fill"></i> Open Daily 8 AM – 11 PM</span></div></div>
+<nav class="navbar navbar-expand-lg sticky-top main-nav"><div class="container">
+<a class="navbar-brand brand" href="index.html"><span class="flame-ic"><i class="bi bi-fire"></i></span>Fork<em>&amp;</em>Flame</a>
+<button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu" aria-label="Menu"><span class="navbar-toggler-icon"></span></button>
+<div class="collapse navbar-collapse" id="navMenu"><ul class="navbar-nav mx-auto align-items-lg-center"><li class="nav-item"><a class="nav-link " href="index.html">Home</a></li><li class="nav-item"><a class="nav-link " href="menu.html">Menu</a></li><li class="nav-item"><a class="nav-link " href="about.html">About Us</a></li><li class="nav-item"><a class="nav-link " href="contact.html">Contact</a></li>
+<li class="nav-item dropdown"><a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown">Categories</a><ul class="dropdown-menu"><li><a class="dropdown-item" href="menu.html?cat=breakfast">Breakfast</a></li><li><a class="dropdown-item" href="menu.html?cat=lunch">Lunch</a></li><li><a class="dropdown-item" href="menu.html?cat=dinner">Dinner</a></li><li><a class="dropdown-item" href="menu.html?cat=fast-food">Fast Food</a></li><li><a class="dropdown-item" href="menu.html?cat=pizza">Pizza</a></li><li><a class="dropdown-item" href="menu.html?cat=burger">Burger</a></li><li><a class="dropdown-item" href="menu.html?cat=biryani">Biryani</a></li><li><a class="dropdown-item" href="menu.html?cat=chicken">Chicken</a></li><li><a class="dropdown-item" href="menu.html?cat=drinks">Drinks</a></li><li><a class="dropdown-item" href="menu.html?cat=desserts">Desserts</a></li></ul></li>
+<li class="nav-item"><a class="nav-link " href="track-order.html">Track Order</a></li></ul>
+<form class="header-search me-3" action="menu.html" method="get"><input type="search" name="q" placeholder="Search biryani, burger…" aria-label="Search food">
+<button type="submit" aria-label="Search"><i class="bi bi-search"></i></button></form>
+<div class="d-flex align-items-center gap-2 py-2 py-lg-0">
+<a href="wishlist.html" class="icon-btn" title="Wishlist"><i class="bi bi-heart"></i><span class="badge-count wish-count">0</span></a>
+<button class="icon-btn" data-bs-toggle="offcanvas" data-bs-target="#cartDrawer" title="Cart"><i class="bi bi-bag"></i><span class="badge-count cart-count">0</span></button>
+<span class="auth-area d-flex align-items-center gap-2"></span></div></div></div></nav><main><section class="auth-wrap"><div class="auth-card">
+<div class="text-center mb-4"><span class="flame-ic" style="display:inline-grid;place-items:center;width:56px;height:56px;border-radius:16px;background:linear-gradient(135deg,var(--flame),var(--flame2));color:#fff;font-size:1.6rem"><i class="bi bi-fire"></i></span>
+<h2 class="font-display fw-bold mt-3 mb-1">Create Account</h2><p class="lead-muted mb-0">Join Fork &amp; Flame and get 15% off your first order.</p></div>
+<form onsubmit="handleRegister(event)"><div class="mb-3"><label class="form-label">Full Name</label>
+<input id="regName" class="form-control" placeholder="Your full name" required></div>
+<div class="mb-3"><label class="form-label">Email Address</label>
+<input id="regEmail" type="email" class="form-control" placeholder="you@email.com" required></div>
+<div class="mb-3"><label class="form-label">Phone Number</label>
+<input id="regPhone" class="form-control" placeholder="+880 1XXX-XXXXXX" required></div>
+<div class="row g-3"><div class="col-md-6"><label class="form-label">Password</label><div class="input-group">
+<input id="regPass" type="password" class="form-control" placeholder="Min. 6 characters" required minlength="6">
+<button class="btn btn-outline-secondary" type="button" onclick="togglePass('regPass',this)"><i class="bi bi-eye"></i></button></div></div>
+<div class="col-md-6"><label class="form-label">Confirm Password</label>
+<input id="regPass2" type="password" class="form-control" placeholder="Repeat password" required minlength="6"></div></div>
+<div class="form-check my-4"><input class="form-check-input" type="checkbox" id="terms" required>
+<label class="form-check-label small" for="terms">I agree to the Terms of Service and Privacy Policy</label></div>
+<button class="btn btn-flame btn-lg w-100">Create Account <i class="bi bi-arrow-right"></i></button></form>
+<p class="text-center mt-4 mb-0">Already have an account? <a href="login.html" class="fw-bold text-danger">Login here</a></p>
+</div></section></main><div class="footer-spacer"></div><footer class="footer"><div class="container">
+<div class="newsletter"><div class="row align-items-center g-3"><div class="col-lg-6">
+<h3 class="font-display fw-bold mb-1">Get 15% off your first order</h3>
+<p class="mb-0 opacity-75">Join our newsletter for secret menus, weekend deals and new dishes.</p></div>
+<div class="col-lg-6"><form class="d-flex gap-2 newsletter-form">
+<input type="email" class="form-control" placeholder="Your email address" required>
+<button class="btn btn-dark fw-bold px-4" type="submit">Subscribe</button></form></div></div></div>
+<div class="row g-4 pb-4"><div class="col-lg-4">
+<a class="brand text-white" href="index.html"><span class="flame-ic"><i class="bi bi-fire"></i></span>Fork<em>&amp;</em>Flame</a>
+<p class="mt-3">Premium restaurant &amp; cloud kitchen serving flame-grilled favourites, dum biryani, wood-fired pizza and more — hot at your door in 30–45 minutes.</p>
+<p class="socials"><a href="#" aria-label="Facebook"><i class="bi bi-facebook"></i></a><a href="#" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+<a href="#" aria-label="Twitter"><i class="bi bi-twitter-x"></i></a><a href="#" aria-label="YouTube"><i class="bi bi-youtube"></i></a></p></div>
+<div class="col-6 col-lg-2"><h5>Explore</h5><ul><li><a href="menu.html">Full Menu</a></li><li><a href="menu.html?cat=biryani">Biryani</a></li>
+<li><a href="menu.html?cat=pizza">Pizza</a></li><li><a href="menu.html?cat=burger">Burgers</a></li><li><a href="menu.html?cat=desserts">Desserts</a></li></ul></div>
+<div class="col-6 col-lg-2"><h5>Company</h5><ul><li><a href="about.html">About Us</a></li><li><a href="contact.html">Contact Us</a></li>
+<li><a href="track-order.html">Track Order</a></li><li><a href="wishlist.html">Wishlist</a></li><li><a href="cart.html">My Cart</a></li></ul></div>
+<div class="col-lg-4"><h5>Visit Us</h5><ul>
+<li><i class="bi bi-geo-alt-fill text-warning"></i> House 12, Road 5, Dhanmondi, Dhaka 1205</li>
+<li><i class="bi bi-telephone-fill text-warning"></i> +880 1700-000000</li>
+<li><i class="bi bi-envelope-fill text-warning"></i> hello@forkandflame.example</li>
+<li><i class="bi bi-clock-fill text-warning"></i> Mon–Sun: 8:00 AM – 11:00 PM</li></ul></div></div>
+<div class="footer-bottom d-flex justify-content-between flex-wrap gap-2">
+<span>© <span id="year"></span> Fork &amp; Flame. All rights reserved.</span>
+<span><i class="bi bi-credit-card"></i> Visa · Mastercard · bKash · Nagad · Cash on Delivery</span></div></div></footer>
+<div class="offcanvas offcanvas-end cart-drawer" tabindex="-1" id="cartDrawer"><div class="offcanvas-header border-bottom">
+<h5 class="offcanvas-title font-display fw-bold"><i class="bi bi-bag text-danger"></i> Your Cart</h5>
+<button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button></div>
+<div class="offcanvas-body"><p id="drawerShipMsg" class="small mb-2"></p><div class="free-ship mb-3"><div id="drawerShipBar" style="width:0%"></div></div>
+<div id="drawerItems"></div></div>
+<div class="p-3 border-top"><div class="d-flex justify-content-between fw-bold fs-5 mb-3"><span>Subtotal</span><span id="drawerSubtotal" class="text-danger">$0.00</span></div>
+<div class="d-flex gap-2"><a href="cart.html" class="btn btn-outline-flame flex-fill">View Cart</a>
+<a href="checkout.html" class="btn btn-flame flex-fill">Checkout</a></div></div></div>
+<div class="modal fade" id="quickModal" tabindex="-1"><div class="modal-dialog modal-lg modal-dialog-centered">
+<div class="modal-content"><button type="button" class="btn-close position-absolute top-0 end-0 m-3" style="z-index:5;background-color:#fff" data-bs-dismiss="modal" aria-label="Close"></button>
+<div id="quickBody"></div></div></div></div>
+<nav class="mobile-nav">
+<a href="index.html" data-nav="home"><i class="bi bi-house-door"></i>Home</a>
+<a href="menu.html" data-nav="menu"><i class="bi bi-grid"></i>Menu</a>
+<a href="cart.html" data-nav="cart"><i class="bi bi-bag"></i>Cart<span class="badge-count cart-count">0</span></a>
+<a href="track-order.html" data-nav="track"><i class="bi bi-bicycle"></i>Track</a>
+<a href="login.html" data-nav="login"><i class="bi bi-person"></i>Account</a></nav>
+<div class="toast-wrap" id="toastWrap"></div>
+<button class="back-top" id="backTop" aria-label="Back to top"><i class="bi bi-arrow-up"></i></button>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="js/app.js"></script></body></html>
